@@ -1,0 +1,26 @@
+{
+  "//": "Sandbox-only. Type-checks the interface code (TSX), the Next.js route files, next.config.ts and the verification rig against the loose shims in verify/types. It is NOT a substitute for `npm run typecheck` with the real @types/react and Next.js types.",
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "types": ["node", "geojson"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "paths": { "@/*": ["../src/*"], "pg": ["../tsconfig-shims/pg.d.ts"] }
+  },
+  "include": ["../src/components/**/*.ts", "../src/components/**/*.tsx", "../src/app/**/*.ts", "../src/app/**/*.tsx", "../next.config.ts", "types/*.d.ts", "*.ts", "*.tsx", "stubs/*.ts", "stubs/*.tsx"],
+  "exclude": ["dist"]
+}

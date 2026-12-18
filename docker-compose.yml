@@ -1,0 +1,60 @@
+# WORLDTRACE with Docker Compose.
+#
+#   cp .env.example .env            then fill in the keys you have
+#   docker compose up --build       the app alone, with the in-memory store (http://localhost:3000)
+#
+# With a database (PostgreSQL with PostGIS, records kept across restarts):
+#
+#   1. In .env set  POSTGRES_PASSWORD=<a password without special characters>
+#                   DATABASE_URL=postgres://worldtrace:<the same password>@db:5432/worldtrace
+#   2. docker compose --profile db up --build
+#
+# NOT RUN where this file was written (no Docker there). The image tag below is from memory. Read docs/DEPLOYMENT.md.
+#
+# The app container reads every key from .env when it starts; nothing secret is passed at build time.
+# 511NY: if Docker rejects the variable name 511NY_API_KEY (it starts with a digit), use NY511_API_KEY in .env instead.
+
+services:
+  app:
+    build:
+      context: .
+      target: run
+      args:
+        # The one build-time setting: Next.js inlines NEXT_PUBLIC_ values into the browser bundle.
+        NEXT_PUBLIC_MAP_STYLE_URL: ${NEXT_PUBLIC_MAP_STYLE_URL:-}
+    env_file: .env
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+  # Applies db/migrations, then exits. Runs only with `--profile db`. Built from the stage that has the sources.
+  migrate:
+    profiles: ["db"]
+    build:
+      context: .
+      target: build
+    env_file: .env
+    command: ["npm", "run", "db:migrate"]
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: "no"
+
+  db:
+    profiles: ["db"]
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: worldtrace
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env to use the db profile}
+      POSTGRES_DB: worldtrace
+    volumes:
+      - worldtrace-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U worldtrace -d worldtrace"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+volumes:
+  worldtrace-db:

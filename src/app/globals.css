@@ -1,0 +1,262 @@
+@import 'tailwindcss';
+
+/*
+ * WORLDTRACE palette. These are the same values as PALETTE in src/lib/theme.ts (a test keeps them in step); the map
+ * and a few SVG strings cannot use CSS variables, so they read the TypeScript copy.
+ *
+ * Colour carries meaning and is never decoration:
+ *   cyan   observed directly / working        blue    reported by the operator
+ *   amber  detected from orbit / stale        red     hazard, alert, failure
+ *   greys  not known
+ */
+@theme static {
+  --color-ink: #0e1217;
+  --color-panel: #151b22;
+  --color-raised: #1c242d;
+  --color-line: #2a3541;
+  --color-fg: #e6edf3;
+  --color-muted: #8b98a5;
+  --color-observed: #3dd6f5;
+  --color-reported: #5b9bff;
+  --color-detected: #ff9f2e;
+  --color-news: #9fb3c8;
+  --color-estimated: #a9a4e8;
+  --color-calculated: #7fd8c3;
+  --color-unverified: #8d99a6;
+  --color-caution: #ffc247;
+  --color-danger: #ff5c5c;
+
+  --font-sans: var(--font-plex-sans), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --radius-sm: 3px;
+  --radius-md: 5px;
+  --radius-lg: 8px;
+
+  --shadow-panel: 0 8px 28px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(42, 53, 65, 0.9);
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    background: var(--color-ink);
+    color: var(--color-fg);
+    color-scheme: dark;
+  }
+  body {
+    margin: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overscroll-behavior: none;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-observed);
+    outline-offset: 2px;
+    border-radius: var(--radius-sm);
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  ::selection {
+    background: rgba(61, 214, 245, 0.28);
+  }
+  /* Numbers line up: clocks, counts, coordinates. */
+  .tnum {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum' 1;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-line) transparent;
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-line);
+    border-radius: 4px;
+  }
+  dialog {
+    color: inherit;
+  }
+  dialog::backdrop {
+    background: rgba(6, 9, 12, 0.72);
+    backdrop-filter: blur(2px);
+  }
+}
+
+@layer components {
+  /* A small uppercase heading used above groups of fields. */
+  .kicker {
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+    font-weight: 600;
+  }
+  /* Small explanatory text. Sentences are not set in capitals: a caveat has to be easy to read. */
+  .caption {
+    font-size: 11.5px;
+    line-height: 1.45;
+    color: var(--color-muted);
+  }
+  .panel {
+    background: color-mix(in srgb, var(--color-panel) 94%, transparent);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-panel);
+  }
+  /* The bottom of the page on a phone sits behind the browser's own bar unless the safe area is respected. */
+  .safe-b {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* MapLibre: bring its chrome into the instrument's palette. */
+/* Every rule below is written as `[data-panel] .maplibregl-…` (the map's wrapper carries data-panel), which outranks the
+   library's own single-class rules whichever stylesheet is loaded last. */
+[data-panel] .maplibregl-map {
+  font-family: var(--font-sans);
+  background: var(--color-ink);
+}
+[data-panel] .maplibregl-ctrl-group {
+  background: var(--color-panel) !important;
+  border: 1px solid var(--color-line);
+  box-shadow: none !important;
+  border-radius: var(--radius-md) !important;
+}
+[data-panel] .maplibregl-ctrl-group button + button {
+  border-top: 1px solid var(--color-line) !important;
+}
+[data-panel] .maplibregl-ctrl-group button .maplibregl-ctrl-icon {
+  filter: invert(1) brightness(0.9);
+}
+[data-panel] .maplibregl-ctrl-attrib {
+  background: rgba(14, 18, 23, 0.82) !important;
+  color: var(--color-muted) !important;
+  font-size: 10.5px;
+}
+[data-panel] .maplibregl-ctrl-attrib a {
+  color: var(--color-news) !important;
+}
+[data-panel] .maplibregl-ctrl-scale {
+  background: rgba(14, 18, 23, 0.7) !important;
+  border-color: var(--color-muted) !important;
+  color: var(--color-muted) !important;
+}
+[data-panel] .maplibregl-popup-content {
+  background: var(--color-panel) !important;
+  color: var(--color-fg) !important;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md) !important;
+  padding: 6px 9px !important;
+  box-shadow: var(--shadow-panel) !important;
+  font-size: 12px;
+  max-width: 260px;
+}
+[data-panel] .maplibregl-popup-anchor-top .maplibregl-popup-tip,
+[data-panel] .maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+[data-panel] .maplibregl-popup-anchor-top-right .maplibregl-popup-tip {
+  border-bottom-color: var(--color-line) !important;
+}
+[data-panel] .maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+[data-panel] .maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+[data-panel] .maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip {
+  border-top-color: var(--color-line) !important;
+}
+
+/* Timeline scrubber: sits flush under the event histogram with a 26px touch target and high-contrast playhead thumb. */
+@layer components {
+  .wt-range {
+    -webkit-appearance: none;
+    appearance: none;
+    display: block;
+    height: 26px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  .wt-range::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 2px;
+    background: linear-gradient(
+      to right,
+      var(--wt-track-fill, var(--color-observed)) 0%,
+      var(--wt-track-fill, var(--color-observed)) var(--wt-progress, 100%),
+      var(--color-line) var(--wt-progress, 100%),
+      var(--color-line) 100%
+    );
+  }
+  .wt-range::-moz-range-track {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--color-line);
+  }
+  .wt-range::-moz-range-progress {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--wt-track-fill, var(--color-observed));
+  }
+  .wt-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    margin-top: -7px;
+    border-radius: 50%;
+    border: 2px solid var(--color-ink);
+    background: var(--wt-track-fill, var(--color-observed));
+    box-shadow: 0 0 0 1px var(--wt-track-fill, var(--color-observed)), 0 1px 4px rgba(0, 0, 0, 0.55);
+    transition: transform 120ms ease;
+  }
+  .wt-range:hover::-webkit-slider-thumb,
+  .wt-range:focus-visible::-webkit-slider-thumb {
+    transform: scale(1.12);
+  }
+  .wt-range::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 2px solid var(--color-ink);
+    background: var(--wt-track-fill, var(--color-observed));
+    box-shadow: 0 0 0 1px var(--wt-track-fill, var(--color-observed)), 0 1px 4px rgba(0, 0, 0, 0.55);
+    transition: transform 120ms ease;
+  }
+  .wt-range:hover::-moz-range-thumb,
+  .wt-range:focus-visible::-moz-range-thumb {
+    transform: scale(1.12);
+  }
+}
+
+/* On a wide screen the intelligence panel floats over the right edge of the map. Keep the map's own controls and its
+   attribution clear of it, so the attribution is never hidden. */
+@media (min-width: 1024px) {
+  [data-panel='open'] .maplibregl-ctrl-bottom-right {
+    right: 412px;
+  }
+  /* The layer rail floats over the left edge of the map, so the scale sits beside it, not behind it. */
+  [data-panel] .maplibregl-ctrl-bottom-left {
+    left: 88px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

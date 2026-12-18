@@ -1,0 +1,23 @@
+{
+  "//": "Strict, DOM-free check of the framework-independent code (core, connectors, server, lib, tests, scripts). Runs with plain `tsc` and executes under Node's native type stripping, so only erasable TypeScript syntax is allowed.",
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": ["node"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "paths": { "pg": ["./tsconfig-shims/pg.d.ts"] }
+  },
+  "include": ["src/core/**/*.ts", "src/connectors/**/*.ts", "src/server/**/*.ts", "src/lib/**/*.ts", "tests/**/*.ts", "scripts/**/*.ts"]
+}

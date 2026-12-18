@@ -1,0 +1,135 @@
+/*
+ * SANDBOX STAND-IN for maplibre-gl/dist/maplibre-gl.css. It reproduces only the structural rules (where the control
+ * corners sit, how big the buttons are, how a popup is anchored) so layout can be checked. It is not the real file.
+ */
+.maplibregl-map {
+  position: relative;
+  overflow: hidden;
+  -webkit-tap-highlight-color: rgb(0 0 0 / 0);
+}
+.maplibregl-canvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.maplibregl-control-container {
+  pointer-events: none;
+}
+.maplibregl-ctrl-top-left,
+.maplibregl-ctrl-top-right,
+.maplibregl-ctrl-bottom-left,
+.maplibregl-ctrl-bottom-right {
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+}
+.maplibregl-ctrl-top-left { top: 0; left: 0; }
+.maplibregl-ctrl-top-right { top: 0; right: 0; }
+.maplibregl-ctrl-bottom-left { bottom: 0; left: 0; }
+.maplibregl-ctrl-bottom-right { bottom: 0; right: 0; }
+.maplibregl-ctrl {
+  clear: both;
+  pointer-events: auto;
+}
+.maplibregl-ctrl-top-left .maplibregl-ctrl { margin: 10px 0 0 10px; float: left; }
+.maplibregl-ctrl-top-right .maplibregl-ctrl { margin: 10px 10px 0 0; float: right; }
+.maplibregl-ctrl-bottom-left .maplibregl-ctrl { margin: 0 0 10px 10px; float: left; }
+.maplibregl-ctrl-bottom-right .maplibregl-ctrl { margin: 0 10px 10px 0; float: right; }
+.maplibregl-ctrl-group {
+  border-radius: 4px;
+  background: #fff;
+}
+.maplibregl-ctrl-group:not(:empty) {
+  box-shadow: 0 0 0 2px rgb(0 0 0 / 0.1);
+}
+.maplibregl-ctrl-group button {
+  width: 29px;
+  height: 29px;
+  display: block;
+  padding: 0;
+  outline: none;
+  border: 0;
+  box-sizing: border-box;
+  background-color: transparent;
+  cursor: pointer;
+}
+.maplibregl-ctrl-group button + button {
+  border-top: 1px solid #ddd;
+}
+.maplibregl-ctrl-icon {
+  display: block;
+  font: 600 16px/29px sans-serif;
+  color: #333;
+  text-align: center;
+}
+.maplibregl-ctrl-scale {
+  background-color: rgb(255 255 255 / 0.75);
+  font-size: 10px;
+  border: 2px solid #333;
+  border-top: #333;
+  padding: 0 5px;
+  color: #333;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+.maplibregl-ctrl-attrib.maplibregl-compact {
+  min-height: 20px;
+  margin: 10px;
+  position: relative;
+  background-color: #fff;
+  border-radius: 12px;
+  box-sizing: content-box;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+}
+.maplibregl-ctrl-attrib-button {
+  width: 24px;
+  height: 24px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  font: italic 700 13px serif;
+  color: #333;
+}
+.maplibregl-ctrl-attrib-inner {
+  display: none;
+  padding: 2px 8px;
+  font: 12px/20px sans-serif;
+  white-space: nowrap;
+}
+.maplibregl-ctrl-attrib.maplibregl-compact-show .maplibregl-ctrl-attrib-inner {
+  display: block;
+}
+.maplibregl-popup {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  will-change: transform;
+  pointer-events: none;
+  z-index: 3;
+}
+.maplibregl-popup-anchor-bottom {
+  flex-direction: column-reverse;
+  transform: translate(-50%, -100%);
+}
+.maplibregl-popup-tip {
+  width: 0;
+  height: 0;
+  border: 10px solid transparent;
+  z-index: 1;
+}
+.maplibregl-popup-anchor-bottom .maplibregl-popup-tip {
+  align-self: center;
+  border-bottom: none;
+  border-top-color: #fff;
+}
+.maplibregl-popup-content {
+  position: relative;
+  background: #fff;
+  border-radius: 3px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.1);
+  padding: 15px 10px;
+  pointer-events: auto;
+}

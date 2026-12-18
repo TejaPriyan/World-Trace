@@ -1,0 +1,654 @@
+{
+  "probedAt": "2026-12-18T10:35:20.788Z",
+  "node": "v24.22.1",
+  "results": [
+    {
+      "id": "windy-webcams",
+      "outcome": "not_configured",
+      "note": "central London: not_configured; Andhra Pradesh region: not_configured",
+      "areas": [
+        {
+          "id": "windy-webcams",
+          "area": "central London",
+          "outcome": "not_configured",
+          "records": 0,
+          "ms": 2,
+          "note": "Windy Webcams API v3 needs WINDY_WEBCAMS_API_KEY to be set.",
+          "firstRecordId": null
+        },
+        {
+          "id": "windy-webcams",
+          "area": "Andhra Pradesh region",
+          "outcome": "not_configured",
+          "records": 0,
+          "ms": 1,
+          "note": "Windy Webcams API v3 needs WINDY_WEBCAMS_API_KEY to be set.",
+          "firstRecordId": null
+        }
+      ]
+    },
+    {
+      "id": "lta-traffic-images",
+      "outcome": "not_configured",
+      "note": "worldwide list: not_configured",
+      "areas": [
+        {
+          "id": "lta-traffic-images",
+          "area": "worldwide list",
+          "outcome": "not_configured",
+          "records": 0,
+          "ms": 0,
+          "note": "LTA DataMall traffic images (Singapore) needs LTA_DATAMALL_ACCOUNT_KEY to be set.",
+          "firstRecordId": null
+        }
+      ]
+    },
+    {
+      "id": "datagovsg-traffic-images",
+      "outcome": "ok",
+      "note": "worldwide list: ok (8 records)",
+      "areas": [
+        {
+          "id": "datagovsg-traffic-images",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 8,
+          "ms": 378,
+          "note": "",
+          "firstRecordId": "datagovsg-traffic-images:2701"
+        }
+      ]
+    },
+    {
+      "id": "511ny-cameras",
+      "outcome": "not_configured",
+      "note": "worldwide list: not_configured",
+      "areas": [
+        {
+          "id": "511ny-cameras",
+          "area": "worldwide list",
+          "outcome": "not_configured",
+          "records": 0,
+          "ms": 1,
+          "note": "511NY traffic cameras (NYSDOT) needs 511NY_API_KEY to be set.",
+          "firstRecordId": null
+        }
+      ]
+    },
+    {
+      "id": "caltrans-cctv",
+      "outcome": "ok",
+      "note": "worldwide list: ok (3626 records)",
+      "areas": [
+        {
+          "id": "caltrans-cctv",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 3626,
+          "ms": 20768,
+          "note": "",
+          "firstRecordId": "caltrans-cctv:D2-1"
+        }
+      ]
+    },
+    {
+      "id": "public-live-streams",
+      "outcome": "ok",
+      "note": "worldwide list: ok (5109 records)",
+      "areas": [
+        {
+          "id": "public-live-streams",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 5109,
+          "ms": 935,
+          "note": "",
+          "firstRecordId": "public-live-streams:hessen_mobil-60e8a6195a9e3ced"
+        }
+      ]
+    },
+    {
+      "id": "digitraffic-weathercam",
+      "outcome": "ok",
+      "note": "worldwide list: ok (2281 records)",
+      "areas": [
+        {
+          "id": "digitraffic-weathercam",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 2281,
+          "ms": 800,
+          "note": "",
+          "firstRecordId": "digitraffic-weathercam:C0150301"
+        }
+      ]
+    },
+    {
+      "id": "tfl-jamcams",
+      "outcome": "ok",
+      "note": "worldwide list: ok (889 records)",
+      "areas": [
+        {
+          "id": "tfl-jamcams",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 889,
+          "ms": 1274,
+          "note": "",
+          "firstRecordId": "tfl-jamcams:JamCams_00002.00865"
+        }
+      ]
+    },
+    {
+      "id": "hk-td-cctv",
+      "outcome": "ok",
+      "note": "worldwide list: ok (1015 records)",
+      "areas": [
+        {
+          "id": "hk-td-cctv",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 1015,
+          "ms": 418,
+          "note": "",
+          "firstRecordId": "hk-td-cctv:H429F"
+        }
+      ]
+    },
+    {
+      "id": "austin-cctv",
+      "outcome": "ok",
+      "note": "worldwide list: ok (816 records)",
+      "areas": [
+        {
+          "id": "austin-cctv",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 816,
+          "ms": 3333,
+          "note": "",
+          "firstRecordId": "austin-cctv:229"
+        }
+      ]
+    },
+    {
+      "id": "youtube-live-discovery",
+      "outcome": "skipped",
+      "note": "worldwide list: skipped",
+      "areas": [
+        {
+          "id": "youtube-live-discovery",
+          "area": "worldwide list",
+          "outcome": "skipped",
+          "records": 0,
+          "ms": 0,
+          "note": "One search costs 100 of the default 10,000 daily quota units. Add --include-costly to ask it.",
+          "firstRecordId": null
+        }
+      ]
+    },
+    {
+      "id": "adsb-lol",
+      "outcome": "ok",
+      "note": "central London: ok (77 records); Andhra Pradesh region: ok (22 records)",
+      "areas": [
+        {
+          "id": "adsb-lol",
+          "area": "central London",
+          "outcome": "ok",
+          "records": 77,
+          "ms": 2328,
+          "note": "",
+          "firstRecordId": "adsb-lol:40688e"
+        },
+        {
+          "id": "adsb-lol",
+          "area": "Andhra Pradesh region",
+          "outcome": "ok",
+          "records": 22,
+          "ms": 300,
+          "note": "",
+          "firstRecordId": "adsb-lol:8015d3"
+        }
+      ]
+    },
+    {
+      "id": "adsb-fi",
+      "outcome": "ok",
+      "note": "central London: ok (82 records); Andhra Pradesh region: ok (22 records)",
+      "areas": [
+        {
+          "id": "adsb-fi",
+          "area": "central London",
+          "outcome": "ok",
+          "records": 82,
+          "ms": 1241,
+          "note": "",
+          "firstRecordId": "adsb-fi:406f74"
+        },
+        {
+          "id": "adsb-fi",
+          "area": "Andhra Pradesh region",
+          "outcome": "ok",
+          "records": 22,
+          "ms": 292,
+          "note": "",
+          "firstRecordId": "adsb-fi:8015d3"
+        }
+      ]
+    },
+    {
+      "id": "opensky",
+      "outcome": "ok",
+      "note": "central London: ok (75 records); Andhra Pradesh region: ok (3 records)",
+      "areas": [
+        {
+          "id": "opensky",
+          "area": "central London",
+          "outcome": "ok",
+          "records": 75,
+          "ms": 1336,
+          "note": "",
+          "firstRecordId": "opensky:4cc279"
+        },
+        {
+          "id": "opensky",
+          "area": "Andhra Pradesh region",
+          "outcome": "ok",
+          "records": 3,
+          "ms": 3886,
+          "note": "",
+          "firstRecordId": "opensky:80030c"
+        }
+      ]
+    },
+    {
+      "id": "aisstream",
+      "outcome": "not_configured",
+      "note": "Singapore Strait: not_configured; Bay of Bengal off Visakhapatnam: not_configured",
+      "areas": [
+        {
+          "id": "aisstream",
+          "area": "Singapore Strait",
+          "outcome": "not_configured",
+          "records": 0,
+          "ms": 0,
+          "note": "AISstream.io (AIS vessel positions) needs AISSTREAM_API_KEY to be set.",
+          "firstRecordId": null
+        },
+        {
+          "id": "aisstream",
+          "area": "Bay of Bengal off Visakhapatnam",
+          "outcome": "not_configured",
+          "records": 0,
+          "ms": 0,
+          "note": "AISstream.io (AIS vessel positions) needs AISSTREAM_API_KEY to be set.",
+          "firstRecordId": null
+        }
+      ]
+    },
+    {
+      "id": "digitraffic-marine",
+      "outcome": "ok",
+      "note": "worldwide list: ok (948 records)",
+      "areas": [
+        {
+          "id": "digitraffic-marine",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 948,
+          "ms": 1067,
+          "note": "",
+          "firstRecordId": "digitraffic-marine:230938240"
+        }
+      ]
+    },
+    {
+      "id": "usgs-earthquakes",
+      "outcome": "ok",
+      "note": "worldwide list: ok (200 records)",
+      "areas": [
+        {
+          "id": "usgs-earthquakes",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 200,
+          "ms": 1002,
+          "note": "",
+          "firstRecordId": "usgs-earthquakes:aka2026yzcfuq"
+        }
+      ]
+    },
+    {
+      "id": "emsc-earthquakes",
+      "outcome": "ok",
+      "note": "worldwide list: ok (150 records)",
+      "areas": [
+        {
+          "id": "emsc-earthquakes",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 150,
+          "ms": 1938,
+          "note": "",
+          "firstRecordId": "emsc-earthquakes:20261218_0000108"
+        }
+      ]
+    },
+    {
+      "id": "nasa-eonet",
+      "outcome": "ok",
+      "note": "worldwide list: ok (500 records)",
+      "areas": [
+        {
+          "id": "nasa-eonet",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 500,
+          "ms": 9525,
+          "note": "",
+          "firstRecordId": "nasa-eonet:EONET_27088"
+        }
+      ]
+    },
+    {
+      "id": "gdacs",
+      "outcome": "ok",
+      "note": "worldwide list: ok (100 records)",
+      "areas": [
+        {
+          "id": "gdacs",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 100,
+          "ms": 4080,
+          "note": "",
+          "firstRecordId": "gdacs:EQ-1583181"
+        }
+      ]
+    },
+    {
+      "id": "nws-alerts",
+      "outcome": "ok",
+      "note": "worldwide list: ok (90 records)",
+      "areas": [
+        {
+          "id": "nws-alerts",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 90,
+          "ms": 3804,
+          "note": "",
+          "firstRecordId": "nws-alerts:urn%3Aoid%3A2.49.0.1.840.0.dd06863a9905a1619a12171ccb36972b57122951.001.2"
+        }
+      ]
+    },
+    {
+      "id": "noaa-swpc",
+      "outcome": "ok",
+      "note": "worldwide list: ok (39 records)",
+      "areas": [
+        {
+          "id": "noaa-swpc",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 39,
+          "ms": 1537,
+          "note": "",
+          "firstRecordId": "noaa-swpc:WATA20-1143"
+        }
+      ]
+    },
+    {
+      "id": "nasa-firms",
+      "outcome": "not_configured",
+      "note": "Andhra Pradesh region: not_configured",
+      "areas": [
+        {
+          "id": "nasa-firms",
+          "area": "Andhra Pradesh region",
+          "outcome": "not_configured",
+          "records": 0,
+          "ms": 1,
+          "note": "NASA FIRMS (satellite thermal anomalies) needs NASA_FIRMS_MAP_KEY to be set.",
+          "firstRecordId": null
+        }
+      ]
+    },
+    {
+      "id": "gdelt-doc",
+      "outcome": "failed",
+      "note": "worldwide list: failed - provider_timeout: Could not open a connection to api.gdeltproject.org in time (UND_ERR_CONNECT_TIMEOUT).",
+      "areas": [
+        {
+          "id": "gdelt-doc",
+          "area": "worldwide list",
+          "outcome": "failed",
+          "records": 0,
+          "ms": 10595,
+          "note": "provider_timeout: Could not open a connection to api.gdeltproject.org in time (UND_ERR_CONNECT_TIMEOUT).",
+          "firstRecordId": null
+        }
+      ]
+    },
+    {
+      "id": "un-news",
+      "outcome": "ok",
+      "note": "worldwide list: ok (30 records)",
+      "areas": [
+        {
+          "id": "un-news",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 30,
+          "ms": 509,
+          "note": "",
+          "firstRecordId": "un-news:49d04c25eb860701"
+        }
+      ]
+    },
+    {
+      "id": "spaceflight-news",
+      "outcome": "ok",
+      "note": "worldwide list: ok (25 records)",
+      "areas": [
+        {
+          "id": "spaceflight-news",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 25,
+          "ms": 2854,
+          "note": "",
+          "firstRecordId": "spaceflight-news:41486"
+        }
+      ]
+    },
+    {
+      "id": "who-don",
+      "outcome": "ok",
+      "note": "worldwide list: ok (25 records)",
+      "areas": [
+        {
+          "id": "who-don",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 25,
+          "ms": 627,
+          "note": "",
+          "firstRecordId": "who-don:d09d561e-98be-4a3e-8ccf-83f4c75e4235"
+        }
+      ]
+    },
+    {
+      "id": "open-meteo",
+      "outcome": "ok",
+      "note": "central London: ok (16 records); Andhra Pradesh region: ok (16 records)",
+      "areas": [
+        {
+          "id": "open-meteo",
+          "area": "central London",
+          "outcome": "ok",
+          "records": 16,
+          "ms": 1691,
+          "note": "",
+          "firstRecordId": "open-meteo:51.30_-0.60"
+        },
+        {
+          "id": "open-meteo",
+          "area": "Andhra Pradesh region",
+          "outcome": "ok",
+          "records": 16,
+          "ms": 534,
+          "note": "",
+          "firstRecordId": "open-meteo:15.36_78.35"
+        }
+      ]
+    },
+    {
+      "id": "sensor-community",
+      "outcome": "ok",
+      "note": "central London: ok (28 records); Andhra Pradesh region: ok_empty",
+      "areas": [
+        {
+          "id": "sensor-community",
+          "area": "central London",
+          "outcome": "ok",
+          "records": 28,
+          "ms": 2910,
+          "note": "",
+          "firstRecordId": "sensor-community:100243"
+        },
+        {
+          "id": "sensor-community",
+          "area": "Andhra Pradesh region",
+          "outcome": "ok_empty",
+          "records": 0,
+          "ms": 3502,
+          "note": "No Sensor.Community particulate sensors reported in this map area.",
+          "firstRecordId": null
+        }
+      ]
+    },
+    {
+      "id": "open-meteo-aqi",
+      "outcome": "ok",
+      "note": "central London: ok (9 records); Andhra Pradesh region: ok (9 records)",
+      "areas": [
+        {
+          "id": "open-meteo-aqi",
+          "area": "central London",
+          "outcome": "ok",
+          "records": 9,
+          "ms": 918,
+          "note": "",
+          "firstRecordId": "open-meteo-aqi:51.30_-0.50"
+        },
+        {
+          "id": "open-meteo-aqi",
+          "area": "Andhra Pradesh region",
+          "outcome": "ok",
+          "records": 9,
+          "ms": 817,
+          "note": "",
+          "firstRecordId": "open-meteo-aqi:15.50_78.50"
+        }
+      ]
+    },
+    {
+      "id": "wheretheiss",
+      "outcome": "ok",
+      "note": "worldwide list: ok (1 records)",
+      "areas": [
+        {
+          "id": "wheretheiss",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 1,
+          "ms": 1549,
+          "note": "",
+          "firstRecordId": "wheretheiss:25544"
+        }
+      ]
+    },
+    {
+      "id": "celestrak",
+      "outcome": "ok",
+      "note": "worldwide list: ok (17 records)",
+      "areas": [
+        {
+          "id": "celestrak",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 17,
+          "ms": 1333,
+          "note": "",
+          "firstRecordId": "celestrak:25544"
+        }
+      ]
+    },
+    {
+      "id": "launch-library-2",
+      "outcome": "ok",
+      "note": "worldwide list: ok (25 records)",
+      "areas": [
+        {
+          "id": "launch-library-2",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 25,
+          "ms": 5031,
+          "note": "",
+          "firstRecordId": "launch-library-2:71b49ac5-941f-4804-9943-e9346877914a"
+        }
+      ]
+    },
+    {
+      "id": "ourairports",
+      "outcome": "ok",
+      "note": "Andhra Pradesh region: ok (18 records)",
+      "areas": [
+        {
+          "id": "ourairports",
+          "area": "Andhra Pradesh region",
+          "outcome": "ok",
+          "records": 18,
+          "ms": 1775,
+          "note": "",
+          "firstRecordId": "ourairports:VOHS"
+        }
+      ]
+    },
+    {
+      "id": "cisa-kev",
+      "outcome": "ok",
+      "note": "worldwide list: ok (400 records)",
+      "areas": [
+        {
+          "id": "cisa-kev",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 400,
+          "ms": 217,
+          "note": "",
+          "firstRecordId": "cisa-kev:CVE-2026-151754"
+        }
+      ]
+    },
+    {
+      "id": "worldbank",
+      "outcome": "ok",
+      "note": "worldwide list: ok (6 records)",
+      "areas": [
+        {
+          "id": "worldbank",
+          "area": "worldwide list",
+          "outcome": "ok",
+          "records": 6,
+          "ms": 145,
+          "note": "",
+          "firstRecordId": "worldbank:1W%3ANY.GDP.MKTP.CD"
+        }
+      ]
+    }
+  ]
+}
