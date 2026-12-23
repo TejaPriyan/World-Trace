@@ -1,3 +1,35 @@
 # WORLDTRACE's data endpoints are for the app itself; they are not meant to be crawled.
 User-agent: *
+Allow: /
 Disallow: /api/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+
+Sitemap: https://world-trace.vercel.app/sitemap.xml
+# LLMs: https://world-trace.vercel.app/llms.txt
