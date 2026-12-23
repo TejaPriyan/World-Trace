@@ -1,0 +1,15 @@
+# WORLDTRACE
+
+> Global live intelligence atlas by Teja Priyan combining public webcams, aircraft, ships, natural hazards, news, weather, air quality, and space feeds with strict source attribution and freshness timestamps.
+
+## Live URLs
+- [WORLDTRACE Live Atlas](https://world-trace.vercel.app/)
+- [Source Code (GitHub)](https://github.com/TejaPriyan/World-Trace)
+
+## Core Capabilities
+- **Provenance-First Feeds:** Every data point displays its upstream source, fetch timestamp, and live age—never fabricated telemetry.
+- **Multi-Layer Geospatial Map:** Interactive MapLibre GL map unifying public HLS/DASH cameras, aviation ADS-B tracks, maritime AIS vessels, earthquakes, wildfires, severe weather, AQI stations, global news, and space/satellite passes.
+- **Resilient Engineering:** Built with Next.js 16, React 19, TypeScript, Tailwind CSS, MapLibre GL, and backed by 940+ automated tests.
+
+## Author
+- Teja Priyan — [GitHub](https://github.com/TejaPriyan)
